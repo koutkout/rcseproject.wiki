@@ -89,7 +89,7 @@ Prepare the platform for mounting the step motors and the servo. It should consi
 We need to be able to install a pen holder that is used to attach the pen to the vertical plan. 
 We need to be able to install a surface on which we can mount the paper.
 Wiring the steps motors and servo to the motor shield and then connecting the motor shield to the arduino board.
-Fig 1
+Fig 1![Figrue 1](https://drive.google.com/file/d/12KnLb4ickQ44sRvBbDZQEfKGx_Der9Pm/view?usp=sharing)
  
  
 Some of the electrical components are listed below
@@ -109,6 +109,7 @@ Some of the electrical components are listed below
  
 The software task is some codes written in the Arduino IDE to control the operation of the microcontroller. A snapshot of the arduino IDE is shown below
  
+![Figure 2](https://drive.google.com/file/d/1S9hHzma668uKGpzHiXel5OxYIH3WjokC/view?usp=sharing)
 Fig2
  
  
