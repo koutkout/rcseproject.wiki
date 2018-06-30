@@ -64,7 +64,7 @@ A construction consisting of two steps motors and a servo. Here are the main ste
 ![MandalaDesigner schema](https://github.com/koutkout/rcseproject/blob/master/MandalaDesigner_bb.png)
 
 ## Software task
-The software task is some codes written in the Arduino IDE to control the operation of the microcontroller. Our code is based on based on [Adidax code source](https://github.com/adidax/mini_cnc_plotter_firmware)
+The software task is some codes written in the Arduino IDE to control the operation of the microcontroller. Our code is based on [Adidax code source](https://github.com/adidax/mini_cnc_plotter_firmware)
  
 # 7. Final product
 ![](https://github.com/koutkout/rcseproject/blob/master/img_1.jpg)
