@@ -16,12 +16,9 @@ Anyone with a little knowledge about computers and is interested in drawing or m
  
 # 3. Constraints
 ## Hardware Constraints:
-The two step motors and servo motor should be controlled by the microcontroller
-2.   Movements of the motors should control the attached pen
-3.   The microcontroller should accept user input and control the motors accordingly.
-5.   The paper size that we can draw on is limited by the coverage that our two step motors (taken from DVD) are able to cover which is 5cm. So the maximum area that we can cover is 5cmx5cm
-6.   The speed of drawing is limited to the speed of the stepper motors (in steps per revolution)
-7.   We need the system to be connected to an external computer/laptop because it can’t operate alone
+1.   The paper size that we can draw on is limited by the coverage that our two step motors (taken from DVD) are able to cover which is 5cm. So the maximum area that we can cover is 5cmx5cm
+2.   The speed of drawing is limited to the speed of the stepper motors (in steps per revolution)
+3.   We need the system to be connected to an external computer/laptop because it can’t operate alone
 
 ## Software Constraints
 1. Micro-controller has a limited memory so it is not possible to store complex drawings on it
