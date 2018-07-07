@@ -72,8 +72,8 @@ The software task is some codes written in the Arduino IDE to control the operat
 3. Install the paper on the platform
 4. You will need a G-Code file describing the pattern to draw. You can create it yourself or you can use **inkscape** with gcodetools extension from [cnc-club](https://github.com/cnc-club/gcodetools) to generate the G-Code file
 5. Open the G-Code file and change pen up and pen down lines
-* 'G00 Z........' by 'M300 S30'
-* 'G01 Z........ F100.0(Penetrate)' by 'M300 S50'
+   * 'G00 Z........' by 'M300 S30'
+   * 'G01 Z........ F100.0(Penetrate)' by 'M300 S50'
 6. Start GCTRL processing program, press 'g' for file selection option and select your G-Code file. NB \: we configure it with the portname = "COM7", you may need to change it in case your arduino is using another port
 
 # 8. Final product
