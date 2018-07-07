@@ -65,8 +65,18 @@ A construction consisting of two steps motors and a servo. Here are the main ste
 
 ## Software task
 The software task is some codes written in the Arduino IDE to control the operation of the microcontroller. Our code is based on [Adidax code source](https://github.com/adidax/mini_cnc_plotter_firmware)
- 
-# 7. Final product
+
+# 7. How to use 
+1. Connect Arduino and PC via the USB cable
+2. Plug in the power supply to the Arduino DC jack
+3. Install the paper on the platform
+4. You will need a G-Code file describing the pattern to draw. You can create it yourself or you can use **inkscape** with gcodetools extension from [cnc-club](https://github.com/cnc-club/gcodetools) to generate the G-Code file
+5. Open the G-Code file and change pen up and pen down lines
+* 'G00 Z........' by 'M300 S30'
+* 'G01 Z........ F100.0(Penetrate)' by 'M300 S50'
+6. Start GCTRL processing program, press 'g' for file selection option and select your G-Code file. NB \: we configure it with the portname = "COM7", you may need to change it in case your arduino is using another port
+
+# 8. Final product
 ![](https://github.com/koutkout/rcseproject/blob/master/img_1.jpg)
 ![](https://github.com/koutkout/rcseproject/blob/master/img_2.jpg)
 ![](https://github.com/koutkout/rcseproject/blob/master/img_3.jpg)
