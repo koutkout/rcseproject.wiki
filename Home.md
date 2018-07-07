@@ -74,7 +74,7 @@ The software task is some codes written in the Arduino IDE to control the operat
 5. Open the G-Code file and change pen up and pen down lines
    * 'G00 Z........' by 'M300 S30'
    * 'G01 Z........ F100.0(Penetrate)' by 'M300 S50'
-6. Start GCTRL processing program, press 'g' for file selection option and select your G-Code file. NB \: we configure it with the portname = "COM7", you may need to change it in case your arduino is using another port
+6. Start GCTRL processing program, press 'g' for file selection option and select your G-Code file. **NB \:** we configure GCTRL with the portname = "COM7", you may need to change it in case your arduino is using another port
 
 # 8. Final product
 ![](https://github.com/koutkout/rcseproject/blob/master/img_1.jpg)
